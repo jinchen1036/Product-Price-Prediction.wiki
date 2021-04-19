@@ -11,7 +11,8 @@
  > > 7.  shipping ( int64 )
  > > 8.  item_description ( object )
 
-After sampling, we will only have 1,000 rows and the same 8 columns in the sample dataset. 
+**Sample Dataset:**
+-  After sampling, we will only have 1,000 rows and the same 8 columns in the sample dataset. 
 
 # How to handling the missing values
 - 632,682 missing values in the brand_name column and 6,327 missing values in the category_name column
